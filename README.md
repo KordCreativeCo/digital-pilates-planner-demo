@@ -2,7 +2,7 @@
 
 **[Try the demo](https://kordcreativeco.github.io/digital-pilates-planner-demo/)**
 
-Set the room, tap Generate and teach. The demo has part of the full planner, so you can click through every screen before you buy. There's nothing to sign up for, and it runs in English and Spanish.
+An ADHD-friendly class planner for Pilates instructors: set the room, tap Generate and teach. The demo has part of the full planner, so you can click through every screen before you buy. There's nothing to sign up for, and it runs in English and Spanish.
 
 - **Generate:** mat or reformer classes of 10, 15 or 20 minutes, in the contemporary style
 - **Repertoire and cues:** 60 of the 302 exercises
